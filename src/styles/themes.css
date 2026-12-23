@@ -1,0 +1,417 @@
+/* Public business card themes - nested CSS */
+.page {
+  /* Default fallback palette */
+
+  --background: #f5f0e9;
+  --card: #fffdf9;
+  --text: #30251f;
+  --muted: #746356;
+  --accent: #926238;
+  --accent-dark: #725034;
+  --border: #e8ded2;
+
+  --card-radius: 1.5rem;
+  --button-radius: 0.75rem;
+  --social-radius: 0.875rem;
+
+  background: var(--background);
+  color: var(--text);
+  color-scheme: light;
+
+  transition:
+    background var(--transition-normal),
+    color var(--transition-normal);
+
+  /* Classic theme */
+
+  &.theme-classic {
+    background:
+      radial-gradient(ellipse at top, #e8d9c7 0%, transparent 60%),
+      var(--background);
+
+    &.dark {
+      --background: #1c1713;
+      --card: #29221c;
+      --text: #f5ede4;
+      --muted: #c4b3a3;
+      --accent: #d4ab80;
+      --accent-dark: #e0bd95;
+      --border: #493b30;
+
+      background:
+        radial-gradient(ellipse at top, #38291e 0%, transparent 60%),
+        var(--background);
+
+      .contact-button.primary {
+        color: #29221c;
+      }
+
+      .profile-placeholder {
+        color: #29221c;
+      }
+    }
+  }
+  &.theme-clean {
+    --background: #f1f5f9;
+    --card: #ffffff;
+    --text: #0f172a;
+    --muted: #475569;
+    --accent: #2563eb;
+    --accent-dark: #1d4ed8;
+    --border: #e2e8f0;
+
+    --card-radius: 1.25rem;
+    --button-radius: 0.75rem;
+    --social-radius: 0.75rem;
+
+    background: var(--background);
+
+    .business-card {
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-md);
+    }
+
+    .card-decoration {
+      opacity: 0.04;
+    }
+
+    .contact-button.primary {
+      box-shadow: 0 3px 8px rgba(37, 99, 235, 0.18);
+    }
+
+    .social-link {
+      box-shadow: 0 2px 5px rgba(15, 23, 42, 0.03);
+    }
+
+    .social-icon {
+      background: #eff6ff;
+      color: #2563eb;
+    }
+
+    &.dark {
+      --background: #0f172a;
+      --card: #1e293b;
+      --text: #f8fafc;
+      --muted: #cbd5e1;
+      --accent: #93c5fd;
+      --accent-dark: #60a5fa;
+      --border: #334155;
+
+      background: var(--background);
+      color-scheme: dark;
+
+      .contact-button.primary {
+        color: #0f172a;
+      }
+
+      .profile-placeholder {
+        color: #0f172a;
+      }
+
+      .social-icon {
+        background: #263c5c;
+        color: var(--accent);
+      }
+    }
+  }
+
+  &.theme-dark {
+    --background: #18181b;
+    --card: #27272a;
+    --text: #fafafa;
+    --muted: #b4b4bd;
+    --accent: #d4b675;
+    --accent-dark: #d4b675;
+    --border: #414147;
+
+    --card-radius: 1.25rem;
+    --button-radius: 0.625rem;
+    --social-radius: 0.75rem;
+
+    background:
+      radial-gradient(ellipse at top, #34302a 0%, transparent 60%),
+      var(--background);
+
+    color-scheme: dark;
+
+    .business-card {
+      border-color: var(--border);
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.35);
+    }
+
+    .card-decoration {
+      opacity: 0.06;
+    }
+
+    .contact-button.primary {
+      color: #18181b;
+      box-shadow: 0 4px 12px rgba(212, 182, 117, 0.12);
+    }
+
+    .profile-placeholder {
+      color: #18181b;
+    }
+
+    .social-icon {
+      background: rgba(212, 182, 117, 0.12);
+      color: var(--accent);
+    }
+
+    &.dark {
+      --background: #09090b;
+      --card: #141416;
+      --text: #f4f4f5;
+      --muted: #a1a1aa;
+      --accent: #e6c98b;
+      --accent-dark: #e6c98b;
+      --border: #303036;
+
+      background:
+        radial-gradient(ellipse at top, #242019 0%, transparent 60%),
+        var(--background);
+
+      .business-card {
+        box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+      }
+
+      .social-icon {
+        background: rgba(230, 201, 139, 0.1);
+        color: var(--accent);
+      }
+    }
+  }
+
+  &.theme-colorful {
+    --background: #f5f0ff;
+    --card: #ffffff;
+    --text: #30234a;
+    --muted: #6b5b80;
+    --accent: #7c3aed;
+    --accent-dark: #6d28d9;
+    --border: #e9ddff;
+
+    --card-radius: 1.75rem;
+    --button-radius: 1rem;
+    --social-radius: 1rem;
+
+    background:
+      radial-gradient(circle at 10% 10%, #e9d5ff 0%, transparent 40%),
+      radial-gradient(circle at 90% 90%, #fce7f3 0%, transparent 40%),
+      var(--background);
+
+    color-scheme: light;
+
+    .business-card {
+      border: 1px solid var(--border);
+      box-shadow: 0 20px 60px rgba(139, 92, 246, 0.12);
+    }
+
+    .card-decoration {
+      background: linear-gradient(135deg, #8b5cf6, #ec4899);
+      opacity: 0.1;
+    }
+
+    .contact-button.primary {
+      background: linear-gradient(135deg, #6d28d9, #be185d);
+      border-color: transparent;
+      color: #ffffff;
+      box-shadow: 0 4px 12px rgba(109, 40, 217, 0.18);
+    }
+
+    .profile-placeholder {
+      background: linear-gradient(135deg, #6d28d9, #be185d);
+      color: #ffffff;
+    }
+
+    .social-icon {
+      background: #f3e8ff;
+      color: var(--accent-dark);
+    }
+
+    &.dark {
+      --background: #160f26;
+      --card: #241a38;
+      --text: #f5efff;
+      --muted: #c4b5d8;
+      --accent: #c4b5fd;
+      --accent-dark: #c4b5fd;
+      --border: #44345c;
+
+      background:
+        radial-gradient(circle at 10% 10%, #352050 0%, transparent 40%),
+        radial-gradient(circle at 90% 90%, #3d1935 0%, transparent 40%),
+        var(--background);
+
+      color-scheme: dark;
+
+      .business-card {
+        box-shadow: 0 20px 60px rgba(0, 0, 0, 0.4);
+      }
+
+      .social-icon {
+        background: #382654;
+        color: var(--accent);
+      }
+    }
+  }
+
+  &.theme-elegant {
+    --background: #eae4da;
+    --card: #fffcf5;
+    --text: #352b22;
+    --muted: #756554;
+    --accent: #896332;
+    --accent-dark: #76572f;
+    --border: #cbb994;
+
+    --card-radius: 0.25rem;
+    --button-radius: 0.125rem;
+    --social-radius: 0.125rem;
+
+    background: linear-gradient(135deg, #eae4da, #f5f0e8);
+
+    color-scheme: light;
+
+    .business-card {
+      border: 1px solid var(--border);
+      outline: 1px solid var(--border);
+      outline-offset: -6px;
+
+      box-shadow: 0 18px 50px rgba(53, 43, 34, 0.12);
+    }
+
+    .card-decoration {
+      opacity: 0.03;
+    }
+
+    .profile-label {
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+
+    .profile {
+      h1 {
+        font-weight: 500;
+        letter-spacing: 0.025em;
+      }
+    }
+
+    .profile-title {
+      font-style: italic;
+    }
+
+    .card-divider {
+      background: var(--border);
+    }
+
+    .contact-button {
+      letter-spacing: 0.025em;
+      font-weight: 500;
+
+      &.primary {
+        background: var(--accent-dark);
+        border-color: var(--accent-dark);
+        color: #fffaf0;
+      }
+
+      &.secondary {
+        background: transparent;
+        border-color: var(--border);
+      }
+    }
+
+    .social-link {
+      background: transparent;
+      border-color: var(--border);
+      box-shadow: none;
+    }
+
+    .social-icon {
+      background: #eee7da;
+      color: var(--accent-dark);
+      border-radius: var(--radius-sm);
+    }
+
+    .business-details {
+      border-block-start-color: var(--border);
+    }
+
+    .card-footer {
+      color: var(--muted);
+      letter-spacing: 0.025em;
+    }
+
+    &[dir="rtl"] {
+      .profile-label,
+      .profile h1,
+      .contact-button,
+      .card-footer {
+        letter-spacing: normal;
+      }
+
+      .profile-title {
+        font-style: normal;
+      }
+    }
+
+    &.dark {
+      --background: #171512;
+      --card: #24201b;
+      --text: #f5ede0;
+      --muted: #bfb09d;
+      --accent: #d6b985;
+      --accent-dark: #d6b985;
+      --border: #514638;
+
+      background: linear-gradient(135deg, #171512, #211c16);
+
+      color-scheme: dark;
+
+      .business-card {
+        box-shadow: 0 20px 60px rgba(0, 0, 0, 0.45);
+      }
+
+      .contact-button.primary {
+        color: #24201b;
+      }
+
+      .contact-button.secondary,
+      .social-link {
+        background: transparent;
+      }
+
+      .profile-placeholder {
+        color: #24201b;
+      }
+
+      .social-icon {
+        background: #393025;
+        color: var(--accent);
+      }
+    }
+  }
+
+  &.dark {
+    /* shared block */
+    color-scheme: dark;
+
+    .business-card {
+      border-color: var(--border);
+      background: var(--card);
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+    }
+
+    .contact-button.secondary,
+    .social-link {
+      background: var(--card);
+      color: var(--text);
+      border-color: var(--border);
+    }
+
+    .social-icon {
+      background: rgba(255, 255, 255, 0.08);
+      color: var(--accent);
+    }
+  }
+}

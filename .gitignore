@@ -1,0 +1,58 @@
+# Dependencies
+node_modules/
+
+# Production builds
+dist/
+dist-ssr/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+.dev.vars
+.dev.vars.*
+
+# Cloudflare legacy files
+.wrangler/
+password-initializer.htm
+verify-password.cjs
+
+# Local configuration
+*.local
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Testing
+coverage/
+
+# Editor settings
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# TypeScript build cache
+*.tsbuildinfo
+
+# Temporary files
+*.tmp
+*.temp
+*.1
+1*.*
+*1.*
+# Local client testing
+/test-clients/

@@ -1,0 +1,50 @@
+{
+  "profile": {
+    "name": "Ahmed Hassan",
+    "nameAr": "أحمد حسن",
+    "title": "Business Consultant",
+    "titleAr": "مستشار أعمال",
+    "bio": "Helping businesses grow and achieve their goals.",
+    "bioAr": "أساعد الشركات على النمو وتحقيق أهدافها.",
+    "photo": "./images/profile.jpg",
+    "phone": "+201000000000",
+    "whatsapp": "+201000000000",
+    "email": "ahmed@example.com",
+    "address": "Alexandria, Egypt",
+    "addressAr": "الإسكندرية، مصر"
+  },
+  "links": [
+    {
+      "id": "1",
+      "platform": "facebook",
+      "label": "Facebook",
+      "labelAr": "فيسبوك",
+      "url": "https://www.facebook.com/",
+      "enabled": true,
+      "order": 1
+    },
+    {
+      "id": "2",
+      "platform": "linkedin",
+      "label": "LinkedIn",
+      "labelAr": "لينكد إن",
+      "url": "https://www.linkedin.com/",
+      "enabled": true,
+      "order": 2
+    },
+    {
+      "id": "3",
+      "platform": "instagram",
+      "label": "Instagram",
+      "labelAr": "إنستجرام",
+      "url": "https://www.instagram.com/",
+      "enabled": true,
+      "order": 3
+    }
+  ],
+  "settings": {
+    "defaultLanguage": "en",
+    "theme": "light",
+    "cardTheme": "clean"
+  }
+}
